@@ -132,3 +132,4 @@ The K-Means algorithm successfully segmented customers into meaningful behaviour
 - Pandas documentation: https://pandas.pydata.org
 - Matplotlib documentation: https://matplotlib.org
 - Mall Customers Dataset concept: Kaggle — Mall Customer Segmentation Data
+# CustomerSegmentation_47
